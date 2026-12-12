@@ -1,5 +1,5 @@
 const env = import.meta.env;
-export const demo = env.VITE_DEMO_MODE !== "false";
+export const demo = env.VITE_DEMO_MODE == "false";
 export const siteUrl = (env.VITE_SITE_URL || "").replace(/\/+$/, "");
 const query = encodeURIComponent(
   "Sri Vigneswara Catering, 28/3/54 Mupadu Road, Nellore 524002",

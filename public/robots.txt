@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-# Demo is protected by meta noindex. Build regenerates sitemap/robots.
+
+Sitemap: https://sri-vigneshwara-catrings.vercel.app/sitemap.xml
